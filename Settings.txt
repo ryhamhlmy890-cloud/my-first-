@@ -1,0 +1,83 @@
+<h1>اهلا بيكم في موقع ريهام 🔥</h1> 
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Reham AI</title>
+
+<style>
+body{
+background:black;
+color:white;
+font-family:Arial;
+text-align:center;
+padding-top:100px;
+}
+
+input{
+padding:10px;
+width:250px;
+font-size:18px;
+}
+
+button{
+padding:10px;
+font-size:18px;
+margin-top:10px;
+cursor:pointer;
+}
+
+#reply{
+margin-top:20px;
+font-size:25px;
+color:#00ffee;
+}
+</style>
+</head>
+
+<body>
+
+<h1>REHAM AI 🤖</h1>
+
+<input type="text" id="userText" placeholder="اكتبي أي حاجة">
+
+<br>
+
+<button onclick="aiReply()">إرسال</button>
+
+<div id="reply"></div>
+
+<script>
+
+function aiReply(){
+
+let text =
+document.getElementById("userText").value;
+
+let reply = "";
+
+if(text.includes("بحبك")){
+reply = "وأنا كمان 💖";
+}
+
+else if(text.includes("اسمك اي")){
+reply = "أنا Reham AI 🤖";
+}
+
+else if(text.includes("عاملة اي")){
+reply = "تمام طول ما إنتِ موجودة ✨";
+}
+
+else{
+reply = "مش فاهم 😭";
+}
+
+document.getElementById("reply").innerHTML =
+reply;
+
+}
+
+</script>
+
+</body>
+</html>
